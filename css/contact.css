@@ -1,0 +1,24 @@
+/* Contact links with clear platform marks and generous click targets. */
+.contact-bottom.contact-connections { display: block; }
+.contact-methods { display: grid; grid-template-columns: 1.35fr 1fr 1fr; gap: 14px; }
+.contact-method { display: flex; gap: 15px; align-items: center; min-width: 0; padding: 22px 18px; border: 1px solid #f3efdf65; background: #f3efdf08; border-radius: 12px; color: var(--paper); transition: transform .3s cubic-bezier(.16,1,.3,1),background .3s,border-color .3s,box-shadow .3s; }
+.contact-method:hover { background: #f3efdf16; border-color: var(--acid); transform: translateY(-5px); box-shadow: 0 12px 28px #1422241a; }
+.contact-method:active { transform: translateY(-1px) scale(.98); }
+.contact-method-logo { width: 54px; height: 54px; flex: none; display: flex; align-items: center; justify-content: center; border-radius: 13px; box-shadow: 0 4px 12px #14222420; transition: transform .35s cubic-bezier(.16,1,.3,1); }
+.contact-method:hover .contact-method-logo { transform: rotate(-7deg) scale(1.06); }
+.contact-method-logo svg { width: 31px; height: 31px; }
+.contact-method-email .contact-method-logo { background: var(--acid); color: var(--ink); }
+.contact-method-github .contact-method-logo { background: #142224; color: #fff; }
+.contact-method-linkedin .contact-method-logo { background: #0a66c2; color: #fff; }
+.contact-method-copy { display: grid; gap: 5px; flex: 1; min-width: 0; }
+.contact-method-name { font-family: var(--body); font-size: 15px; font-weight: 600; letter-spacing: -.025em; }
+.contact-method-value { font-size: 9px; line-height: 1.7; opacity: .85; overflow-wrap: anywhere; }
+.contact-method-arrow { flex: none; opacity: .75; transition: transform .3s,opacity .3s; }
+.contact-method-arrow svg { width: 17px; height: 17px; }
+.contact-method:hover .contact-method-arrow { transform: translate(2px,-2px); opacity: 1; }
+.contact-back-top { display: flex; justify-content: space-between; align-items: center; width: fit-content; min-height: 44px; margin-top: 24px; margin-left: auto; gap: 25px; font-size: 10px; }
+.contact-back-top>span:last-child { display: flex; width: 30px; height: 30px; align-items: center; justify-content: center; border: 1px solid #f3efdf60; border-radius: 50%; font-size: 16px; transition: background .2s,color .2s; }
+.contact-back-top:hover>span:last-child { background: var(--acid); color: var(--ink); }
+@media(max-width:1050px) { .contact-methods { grid-template-columns: 1fr; } .contact-method { padding: 19px 22px; } .contact-method-copy { gap: 4px; } .contact-method-value { font-size: 11px; } }
+@media(max-width:767px) { .contact-methods { gap: 12px; } .contact-method { padding: 17px; gap: 13px; } .contact-method-logo { width: 48px; height: 48px; border-radius: 11px; } .contact-method-logo svg { width: 28px; height: 28px; } .contact-method-name { font-size: 15px; } .contact-method-value { font-size: 10px; } }
+@media(prefers-reduced-motion:reduce) { .contact-method,.contact-method-logo,.contact-method-arrow { transition: none; } .contact-method:hover,.contact-method:active,.contact-method:hover .contact-method-logo,.contact-method:hover .contact-method-arrow { transform: none; } }
